@@ -324,7 +324,8 @@
       add(box, h('p', { class: 'q-meta' }, 'Question ' + (st.i + 1) + ' sur ' + list.length,
         q.from ? h('span', { class: 'q-from', style: '--qc:' + q.from.couleur }, 'Activité ' + q.from.num) : null));
       if (q.img) add(box, h('figure', { class: 'q-img' },
-        h('img', { src: 'assets/img/' + q.img, alt: 'Schéma numéroté à utiliser pour répondre' })));
+        h('a', { href: 'assets/img/' + q.img, target: '_blank', rel: 'noopener', title: 'Agrandir le document' },
+          h('img', { src: 'assets/img/' + q.img, alt: 'Document à utiliser pour répondre' }))));
       var fb = h('div', { class: 'fb', 'aria-live': 'polite' });
       var nextRow = h('div', { class: 'next-row' });
       var zone = h('div');
